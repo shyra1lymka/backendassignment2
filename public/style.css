@@ -1,0 +1,91 @@
+* { /*universal selector, selects every html el */
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fdf2f8;
+  color: #3b1d3a;
+  line-height: 1.6; /*times the font size*/
+}
+
+nav {
+  flex-wrap: wrap;
+  display: flex; /*def horizontal, vertically center*/
+  align-items: center;
+  gap: 24px;
+  padding: 16px 32px; /*top-bottom, left-right*/
+  background: #c026d3;
+}
+
+form {
+  display: grid;
+  gap: 10px;
+  max-width: 480px;
+  font-weight: bold;
+}
+
+input, textarea, button {
+  font: inherit;
+  font-weight: normal;
+  padding: 10px;
+  border: 1px solid #a21caf;
+  border-radius: 6px;
+  min-width: 0;
+}
+
+button {
+  justify-self: start;
+  background: #86198f;
+  color: white;
+  cursor: pointer;
+}
+
+main { overflow-wrap: anywhere; }
+
+nav .logo {
+  margin-right: auto; /*takes up available space to the r*/
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+nav a {
+  color: #ffffff;
+  text-decoration: none; /*default underline for links*/
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+main {
+  max-width: 800px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+h1 {
+  color: #a21caf;
+}
+
+h2 {
+  color: #86198f;
+  margin-top: 32px;
+}
+
+.lead {
+  font-size: 20px;
+}
+
+main a {
+  color: #a21caf;
+}
+
+footer {
+  text-align: center;
+  padding: 24px;
+  color: #86198f;
+}
